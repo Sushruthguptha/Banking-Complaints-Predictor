@@ -14,7 +14,7 @@ st.set_page_config(
 # -----------------------------
 @st.cache_resource
 def load_model():
-    with open("SVC_model (1).pkl", "rb") as f:
+    with open("D:\proj2-Bank_complaints_classification\SVC_model (1).pkl", "rb") as f:
         return pickle.load(f)
 
 model = load_model()
